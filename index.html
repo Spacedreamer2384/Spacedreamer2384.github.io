@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Jerry Jiang</title>
+    <meta name="author" content="Jerry Jiang">
+    <meta name="description" content="Jerry Jiang — PhD student at UCLA working on 3D vision and spatial intelligence.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Jerry Jiang">
+    <meta property="og:description" content="PhD student at UCLA working on 3D vision and spatial intelligence.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://spacedreamer2384.github.io/">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Jerry Jiang">
+    <meta name="twitter:description" content="PhD student at UCLA working on 3D vision and spatial intelligence.">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <style>
+      /* Papers with a wide (non-square) teaser figure */
+      .bio-text:only-child { width: 100%; }  /* full width until a photo is added */
+      .paper.wide { grid-template-columns: 320px minmax(0, 1fr); }
+      .paper.wide .paper-media img { width: 100%; height: auto; display: block; }
+      @media (max-width: 640px) {
+        .paper.wide { grid-template-columns: minmax(0, 1fr); }
+        .paper.wide .paper-media { padding: 12px 12px 0; }
+      }
+    </style>
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Jerry Jiang</h1>
+          <p>
+            I'm a first-year PhD student in Electrical and Computer Engineering at <a href="https://www.ucla.edu/">UCLA</a>, advised by <a href="https://www.ee.ucla.edu/achuta-kadambi/">Prof. Achuta Kadambi</a> in the <a href="https://visual.ee.ucla.edu/">Visual Machines Group</a>.
+            I also collaborate with <a href="https://wzzheng.net/">Wenzhao Zheng</a> and <a href="https://people.eecs.berkeley.edu/~keutzer/">Prof. Kurt Keutzer</a> at <a href="https://bair.berkeley.edu/">BAIR, UC Berkeley</a>.
+          </p>
+          <p>
+            I received my B.Eng. from the <a href="https://www.au.tsinghua.edu.cn/">Department of Automation</a> at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a> in 2026, with a minor in Statistics.
+          </p>
+          <p class="bio-links">
+            <a href="mailto:jjiang26@g.ucla.edu">Email</a> &nbsp;/&nbsp;
+            <!-- <a href="data/JerryJiang-CV.pdf">CV</a> &nbsp;/&nbsp; -->
+            <a href="https://scholar.google.com/citations?user=fivjQRwAAAAJ&amp;hl=en">Scholar</a> &nbsp;/&nbsp;
+            <a href="https://github.com/Spacedreamer2384">GitHub</a>
+          </p>
+        </div>
+        <!-- Photo: put a square image at images/JerryJiang.jpg, then uncomment this block.
+        <div class="bio-photo">
+          <a href="images/JerryJiang.jpg"><img src="images/JerryJiang.jpg" alt="Jerry Jiang" width="405" height="405"></a>
+        </div>
+        -->
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I work on 3D vision and spatial intelligence. I'm interested in building 3D and 4D scene representations that let vision-language models and embodied agents perceive, reason about, and act in the physical world. * denotes equal contribution.
+        </p>
+      </section>
+
+      <section class="papers">
+      <article class="paper wide">
+        <div class="paper-media">
+          <a href="images/proxy3d.jpg"><img src="images/proxy3d.jpg" alt="Proxy3D: Efficient 3D Representations for Vision-Language Models via Semantic Clustering and Alignment" width="288" height="144"></a>
+        </div>
+        <div class="paper-info">
+          <a href="https://wzzheng.net/Proxy3D" class="papertitle">Proxy3D: Efficient 3D Representations for Vision-Language Models via Semantic Clustering and Alignment</a>
+          <div class="paper-authors"><strong>Jerry Jiang</strong>*, <span class="author">Haowen Sun</span>*, <span class="author">Denis Gudovskiy</span>, <span class="author">Yohei Nakata</span>, <span class="author">Tomoyuki Okuno</span>, <a href="https://people.eecs.berkeley.edu/~keutzer/">Kurt Keutzer</a>, <a href="https://wzzheng.net/">Wenzhao Zheng</a></div>
+          <div class="paper-venue"><em>CVPR</em>, 2026</div>
+          <div class="paper-links"><a href="https://wzzheng.net/Proxy3D">project page</a> / <a href="https://arxiv.org/abs/2605.08064">arXiv</a></div>
+          <p class="paper-desc">Grouping semantic and geometric features from video into a few hundred 3D proxy tokens gives VLMs a compact, spatially consistent scene representation with much shorter vision sequences.</p>
+        </div>
+      </article>
+
+      <!-- ===== Template: copy this block for each new paper =====
+      <article class="paper">
+        <div class="paper-media">
+          <div class="one">
+            <div class="two">
+              <video muted loop playsinline preload="none">
+                <source src="images/PAPER.mp4" type="video/mp4">
+              </video>
+            </div>
+            <img src="images/PAPER.jpg" alt="PAPER TITLE" width="160" height="160" loading="lazy">
+          </div>
+        </div>
+        <div class="paper-info">
+          <a href="PROJECT_URL" class="papertitle">PAPER TITLE</a>
+          <div class="paper-authors"><a href="URL">Author A</a>, <strong>Jerry Jiang</strong>, <span class="author">Author B</span></div>
+          <div class="paper-venue"><em>VENUE</em>, YEAR</div>
+          <div class="paper-links"><a href="PROJECT_URL">project page</a> / <a href="ARXIV_URL">arXiv</a> / <a href="CODE_URL">code</a></div>
+          <p class="paper-desc">One-sentence takeaway.</p>
+        </div>
+      </article>
+      (No teaser video? Use the Proxy3D block above instead: a single <img> inside paper-media.)
+      ===== -->
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Website template from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+        </p>
+      </footer>
+    </main>
+
+    <script>
+      document.querySelectorAll('.paper').forEach(function(card) {
+        var thumb = card.querySelector('.one');
+        if (!thumb) return;
+        var video = thumb.querySelector('.two video');
+        if (video && window.matchMedia('(hover: hover)').matches) {
+          card.addEventListener('mouseenter', function() { video.play().catch(function() {}); });
+          card.addEventListener('mouseleave', function() { video.pause(); });
+        }
+        var moved = false;
+        thumb.addEventListener('touchstart', function() { moved = false; }, {passive: true});
+        thumb.addEventListener('touchmove', function() { moved = true; }, {passive: true});
+        thumb.addEventListener('touchend', function() {
+          if (moved) return;
+          var active = !card.classList.contains('hover-active');
+          document.querySelectorAll('.paper.hover-active').forEach(function(other) {
+            other.classList.remove('hover-active');
+            var ov = other.querySelector('.two video');
+            if (ov) ov.pause();
+          });
+          if (active) {
+            card.classList.add('hover-active');
+            if (video) video.play().catch(function() {});
+          }
+        }, {passive: true});
+      });
+    </script>
+  </body>
+</html>
