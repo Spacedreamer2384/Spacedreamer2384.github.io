@@ -11,6 +11,7 @@
     <meta property="og:description" content="PhD student at UCLA working on 3D vision and spatial intelligence.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://spacedreamer2384.github.io/">
+    <meta property="og:image" content="https://spacedreamer2384.github.io/images/personal_photo.jpg">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Jerry Jiang">
     <meta name="twitter:description" content="PhD student at UCLA working on 3D vision and spatial intelligence.">
@@ -18,6 +19,7 @@
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
     <style>
       /* Papers with a wide (non-square) teaser figure */
+      .bio-photo img { aspect-ratio: 1 / 1; object-fit: cover; object-position: center top; }  /* crop any photo to a circle */
       .bio-text:only-child { width: 100%; }  /* full width until a photo is added */
       .paper.wide { grid-template-columns: 320px minmax(0, 1fr); }
       .paper.wide .paper-media img { width: 100%; height: auto; display: block; }
@@ -47,11 +49,9 @@
             <a href="https://github.com/Spacedreamer2384">GitHub</a>
           </p>
         </div>
-        <!-- Photo: put a square image at images/JerryJiang.jpg, then uncomment this block.
         <div class="bio-photo">
-          <a href="images/JerryJiang.jpg"><img src="images/JerryJiang.jpg" alt="Jerry Jiang" width="405" height="405"></a>
+          <a href="images/personal_photo.jpg"><img src="images/personal_photo.jpg" alt="Jerry Jiang" width="405" height="405"></a>
         </div>
-        -->
       </header>
 
       <section class="section-header">
