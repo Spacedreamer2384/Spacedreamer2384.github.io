@@ -23,6 +23,17 @@
       .bio-text:only-child { width: 100%; }  /* full width until a photo is added */
       .paper.wide { grid-template-columns: 320px minmax(0, 1fr); }
       .paper.wide .paper-media img { width: 100%; height: auto; display: block; }
+      .exp { display: grid; grid-template-columns: 192px minmax(0, 1fr); align-items: center; }
+      .exp-logo { padding: 16px; text-align: center; }
+      .exp-logo img { width: 100px; height: 100px; object-fit: contain; }
+      .exp-info { padding: 8px; line-height: 1.5; }
+      .exp-info p { margin: 0 0 10px; }
+      .exp-info p:last-child { margin-bottom: 0; }
+      @media (max-width: 640px) {
+        .exp { grid-template-columns: 96px minmax(0, 1fr); }
+        .exp-logo { padding: 8px; }
+        .exp-logo img { width: 72px; height: 72px; }
+      }
       @media (max-width: 640px) {
         .paper.wide { grid-template-columns: minmax(0, 1fr); }
         .paper.wide .paper-media { padding: 12px 12px 0; }
@@ -97,6 +108,34 @@
       </article>
       (No teaser video? Use the Proxy3D block above instead: a single <img> inside paper-media.)
       ===== -->
+      </section>
+
+      <section class="section-header">
+        <h2>Experience</h2>
+      </section>
+
+      <section class="exp-list">
+        <div class="exp">
+          <div class="exp-logo"><img src="images/logo_ucla.png" alt="UCLA"></div>
+          <div class="exp-info">
+            <p><strong>University of California, Los Angeles</strong>, USA<br>2026.09 - Now</p>
+            <p><strong>Ph.D. Student</strong>, <a href="https://visual.ee.ucla.edu/">Visual Machines Group</a><br>Advisor: <a href="https://www.ee.ucla.edu/achuta-kadambi/">Prof. Achuta Kadambi</a></p>
+          </div>
+        </div>
+        <div class="exp">
+          <div class="exp-logo"><img src="images/logo_berkeley.png" alt="UC Berkeley"></div>
+          <div class="exp-info">
+            <p><strong>Berkeley AI Research (BAIR), UC Berkeley</strong>, USA<br>2025.03 - Now</p>
+            <p><strong>Research Collaborator</strong><br>Advisors: <a href="https://people.eecs.berkeley.edu/~keutzer/">Prof. Kurt Keutzer</a> &amp; <a href="https://wzzheng.net/">Dr. Wenzhao Zheng</a></p>
+          </div>
+        </div>
+        <div class="exp">
+          <div class="exp-logo"><img src="images/logo_tsinghua.png" alt="Tsinghua University"></div>
+          <div class="exp-info">
+            <p><strong>Tsinghua University</strong>, China<br>2022.08 - 2026.06</p>
+            <p><strong>B.Eng. in Automation</strong>, Minor in Statistics<br>Undergraduate Researcher, <a href="http://ivg.au.tsinghua.edu.cn/">Intelligent Vision Group</a><br>Advisors: Prof. Jiwen Lu &amp; Prof. Jie Zhou</p>
+          </div>
+        </div>
       </section>
 
       <footer class="site-footer">
